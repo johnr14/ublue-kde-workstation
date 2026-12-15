@@ -43,7 +43,7 @@ install:
     - neovim
     #- p7zip # 7zip in Fedora 43+
     #- p7zip-plugins
-    - procs
+    #  - procs # orphaned/dropped in Fedora 45
     - psmisc
     - python3-pip
     - python3-devel
