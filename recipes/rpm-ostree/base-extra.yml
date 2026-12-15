@@ -16,7 +16,7 @@ install:
     - dua-cli
     - duf
     - expect
-  #  - eza # Was removed from F42
+    - eza
     - fastfetch
     - fd-find
     - fdupes

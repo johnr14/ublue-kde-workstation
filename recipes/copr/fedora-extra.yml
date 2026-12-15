@@ -2,10 +2,9 @@ modules:
   - type: dnf
     repos:
       copr:
-        - nclundell/fedora-extras
+        - lihaohong/yazi
     install:
       packages:
-        - eza
         - yazi
 
 # disable copr pennbauman's port after install
