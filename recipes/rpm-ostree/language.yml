@@ -1,4 +1,5 @@
-type: rpm-ostree
+type: dnf
 install:
-  - langpacks-en
-  - langpacks-fr
+  packages:
+    - langpacks-en
+    - langpacks-fr

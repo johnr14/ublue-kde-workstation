@@ -1,21 +1,22 @@
 
 # Install base packages that provide minimal terminal functions 
 
-type: rpm-ostree
+type: dnf
 install:
-  - aria2
-  - bind-utils
-  - curl
-  - less
-  - lsof
-  - net-tools
-  - nmon
-  - pv
-  - rsync
-  - screen
-  - stow
-  - tar
-  - tree
-  - unzip
-  - wget
-  - zstd
+  packages:
+    - aria2
+    - bind-utils
+    - curl
+    - less
+    - lsof
+    - net-tools
+    - nmon
+    - pv
+    - rsync
+    - screen
+    - stow
+    - tar
+    - tree
+    - unzip
+    - wget
+    - zstd

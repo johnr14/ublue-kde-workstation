@@ -1,7 +1,8 @@
 modules:
-  - type: rpm-ostree
+  - type: dnf
     install:
-      - crush
+      packages:
+        - crush
 
 # disable copr pennbauman's port after install
   #- type: script

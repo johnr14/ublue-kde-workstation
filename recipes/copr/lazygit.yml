@@ -1,9 +1,11 @@
 modules:
-  - type: rpm-ostree
+  - type: dnf
     repos:
-      - https://copr.fedorainfracloud.org/coprs/atim/lazygit/repo/fedora-%OS_VERSION%/atim-lazygit-fedora-%OS_VERSION%.repo
+      copr:
+        - atim/lazygit
     install:
-      - lazygit
+      packages:
+        - lazygit
 
 # disable copr pennbauman's port after install
   #- type: script

@@ -1,28 +1,29 @@
-type: rpm-ostree
+type: dnf
 install:
-  - ark
-  - audiotube
-  - darktable
-  - digikam
-  - gwenview
-  - kate
-  - kcalc
-  - kcharselect
-  - kcolorchooser
-  - kde-connect
-  - kde-connect-nautilus
-  - kdenlive
-  - kgraphviewer
-  - kmouth
-  - koko
-  - kommit
-  - kompare
-  - korganizer
-  - krdc
-  - krfb
-  - ksystemlog
-  - marknote
-  - plasma-systemmonitor
-  - spectacle
-  - yakuake 
+  packages:
+    - ark
+    - audiotube
+    - darktable
+    - digikam
+    - gwenview
+    - kate
+    - kcalc
+    - kcharselect
+    - kcolorchooser
+    - kde-connect
+    - kde-connect-nautilus
+    - kdenlive
+    - kgraphviewer
+    - kmouth
+    - koko
+    - kommit
+    - kompare
+    - korganizer
+    - krdc
+    - krfb
+    - ksystemlog
+    - marknote
+    - plasma-systemmonitor
+    - spectacle
+    - yakuake
 

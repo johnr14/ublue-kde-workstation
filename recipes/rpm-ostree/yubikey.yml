@@ -1,6 +1,7 @@
-type: rpm-ostree
+type: dnf
 install:
-  - pam_yubico
-  - ykocli
-  - yubikey-manager 
-  - yubikey-manager-qt
+  packages:
+    - pam_yubico
+    - ykocli
+    - yubikey-manager
+    - yubikey-manager-qt

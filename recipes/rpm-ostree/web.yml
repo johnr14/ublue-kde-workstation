@@ -1,6 +1,7 @@
 
-type: rpm-ostree
+type: dnf
 install:
-  - firefox
-  - mozilla-ublock-origin
+  packages:
+    - firefox
+    - mozilla-ublock-origin
 

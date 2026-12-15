@@ -1,9 +1,11 @@
 modules:
-  - type: rpm-ostree
+  - type: dnf
     repos:
-      - https://copr.fedorainfracloud.org/coprs/pennbauman/ports/repo/fedora-%OS_VERSION%/pennbauman-ports-fedora-%OS_VERSION%.repo
+      copr:
+        - pennbauman/ports
     install:
-      - lf
+      packages:
+        - lf
 
 # disable copr pennbauman's port after install
   #- type: script

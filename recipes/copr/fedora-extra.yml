@@ -1,10 +1,12 @@
 modules:
-  - type: rpm-ostree
+  - type: dnf
     repos:
-      - https://copr.fedorainfracloud.org/coprs/nclundell/fedora-extras/repo/fedora-%OS_VERSION%/nclundell-fedora-extras-fedora-%OS_VERSION%.repo
+      copr:
+        - nclundell/fedora-extras
     install:
-      - eza
-      - yazi
+      packages:
+        - eza
+        - yazi
 
 # disable copr pennbauman's port after install
   #- type: script

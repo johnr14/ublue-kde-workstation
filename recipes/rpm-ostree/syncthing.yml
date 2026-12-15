@@ -1,4 +1,5 @@
-type: rpm-ostree
+type: dnf
 install:
-  - syncthing
+  packages:
+    - syncthing
 

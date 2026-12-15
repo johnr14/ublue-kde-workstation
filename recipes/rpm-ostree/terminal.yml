@@ -1,7 +1,8 @@
-type: rpm-ostree
+type: dnf
 install:
-  - alacritty
-  - foot
-  - kitty
-  - kitty-terminfo
-  - yakuake
+  packages:
+    - alacritty
+    - foot
+    - kitty
+    - kitty-terminfo
+    - yakuake

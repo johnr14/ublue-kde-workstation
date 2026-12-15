@@ -1,6 +1,7 @@
 
-type: rpm-ostree
+type: dnf
 install:
-  - cargo
-  - rust
+  packages:
+    - cargo
+    - rust
 

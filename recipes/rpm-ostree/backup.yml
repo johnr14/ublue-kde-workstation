@@ -1,7 +1,8 @@
-type: rpm-ostree
+type: dnf
 install:
-  - borgbackup
-  - borgmatic
-  - rclone
-  - s3fs-fuse 
+  packages:
+    - borgbackup
+    - borgmatic
+    - rclone
+    - s3fs-fuse
 

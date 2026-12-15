@@ -1,5 +1,6 @@
-type: rpm-ostree
+type: dnf
 install:
-  - hipblas 
-  - radeontop 
-  - rocblas
+  packages:
+    - hipblas
+    - radeontop
+    - rocblas

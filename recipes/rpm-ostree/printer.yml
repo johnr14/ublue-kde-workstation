@@ -1,4 +1,5 @@
-type: rpm-ostree
+type: dnf
 install:
-  - printer-driver-brlaser
+  packages:
+    - printer-driver-brlaser
 

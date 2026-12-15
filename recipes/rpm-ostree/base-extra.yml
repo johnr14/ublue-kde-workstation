@@ -1,63 +1,64 @@
 
 # Install base extra packages that provide complete terminal functions without jumping right in a distrobox
 
-type: rpm-ostree
+type: dnf
 install:
-  - age
-  - ansible
-  - atool
-  - bat
-  - bc
-  - binutils
-  - btop
-  - colordiff
-  - dfc
-  - dua-cli
-  - duf
-  - expect
-#  - eza # Was removed from F42
-  - fastfetch
-  - fd-find
-  - fdupes
-  - fish
-  - fontconfig
-  - fzf
-  - gcc
-  - gcc-c++
-  - git
-  - git-delta
-  - gitui
-  - gnupg
-  - gopass
-  - htop
-  - inxi
-  - jhead
-  - jq
-  #  - libstdc++-static # for neovim ?
-  - lm_sensors
-  - make
-  - man
-  - mc
-  - mediainfo
-  - neovim
-  #- p7zip # 7zip in Fedora 43+
-  #- p7zip-plugins
-  - procs
-  - psmisc
-  - python3-pip
-  - python3-devel
-  - ranger
-  - ripgrep
-  - rdfind
-  - rng-tools
-  - sqlite
-  - smartmontools
-  #  - stow
-  - tldr
-  - tmux
-  - trash-cli
-  #  - unrar
-  - w3m
-  - w3m-img
-  - wl-clipboard
-  - zoxide
+  packages:
+    - age
+    - ansible
+    - atool
+    - bat
+    - bc
+    - binutils
+    - btop
+    - colordiff
+    - dfc
+    - dua-cli
+    - duf
+    - expect
+  #  - eza # Was removed from F42
+    - fastfetch
+    - fd-find
+    - fdupes
+    - fish
+    - fontconfig
+    - fzf
+    - gcc
+    - gcc-c++
+    - git
+    - git-delta
+    - gitui
+    - gnupg
+    - gopass
+    - htop
+    - inxi
+    - jhead
+    - jq
+    #  - libstdc++-static # for neovim ?
+    - lm_sensors
+    - make
+    - man
+    - mc
+    - mediainfo
+    - neovim
+    #- p7zip # 7zip in Fedora 43+
+    #- p7zip-plugins
+    - procs
+    - psmisc
+    - python3-pip
+    - python3-devel
+    - ranger
+    - ripgrep
+    - rdfind
+    - rng-tools
+    - sqlite
+    - smartmontools
+    #  - stow
+    - tldr
+    - tmux
+    - trash-cli
+    #  - unrar
+    - w3m
+    - w3m-img
+    - wl-clipboard
+    - zoxide

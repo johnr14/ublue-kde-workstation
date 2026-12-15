@@ -1,15 +1,19 @@
 modules:
-  - type: rpm-ostree
+  - type: dnf
     repos:
-    - https://copr.fedorainfracloud.org/coprs/sneexy/python-validity/repo/fedora-%OS_VERSION%/sneexy-python-validity-fedora-%OS_VERSION%.repo
+      copr:
+        - sneexy/python-validity
     remove:
-      - fprintd
-      - fprintd-pam
+      auto-remove: false
+      packages:
+        - fprintd
+        - fprintd-pam
     install:
-    - open-fprintd
-    - fprintd-clients
-    - fprintd-clients-pam 
-    - python3-validity
+      packages:
+        - open-fprintd
+        - fprintd-clients
+        - fprintd-clients-pam
+        - python3-validity
 
   - type: systemd
     system:

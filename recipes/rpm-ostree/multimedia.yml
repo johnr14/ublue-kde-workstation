@@ -1,10 +1,11 @@
-type: rpm-ostree
+type: dnf
 install:
-  #  - ffmpegthumbnailer
-  - gimp
-  - mpv
-  - vlc
-  - vlc-gui-qt
-  - yt-dlp
-#  - yt-dlp-bash-completion
-#  - yt-dlp-fish-completion
+  packages:
+    #  - ffmpegthumbnailer
+    - gimp
+    - mpv
+    - vlc
+    - vlc-gui-qt
+    - yt-dlp
+  #  - yt-dlp-bash-completion
+  #  - yt-dlp-fish-completion
