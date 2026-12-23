@@ -1,0 +1,8 @@
+modules:
+  - type: dnf
+    repos:
+      files:
+        - https://cli.github.com/packages/rpm/gh-cli.repo
+    install:
+      packages:
+        - gh
