@@ -1,7 +1,19 @@
 
-type: dnf
-install:
-  packages:
-    - firefox
-    - mozilla-ublock-origin
+# fedora-multimedia (negativo17) is disabled in the Bazzite base image, but it is
+# the repo matching the installed openh264 and provides mozilla-openh264 needed
+# by firefox's rich dependency. Enable it for the install, then restore it.
 
+modules:
+  - type: dnf
+    repos:
+      enable:
+        - fedora-multimedia
+    install:
+      packages:
+        - firefox
+        - mozilla-ublock-origin
+        - mozilla-openh264
+  - type: dnf
+    repos:
+      disable:
+        - fedora-multimedia
